@@ -1,1 +1,1 @@
-# Data-structure-23
+#include <stdio.h>Int main(){Int roll[5] = {101,102,103,104,105};Int key = 103, I, found = 0;For(i=0;i<5;i++){If(roll[i] == key){Found = 1;Break;}}If(found)Printf(“Roll number %d found at position %d”, key, i+1);ElsePrintf(“Roll number not found”);Return 0;}OUTPUT Roll number 103 found at position 3
